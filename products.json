@@ -1,0 +1,52 @@
+[
+    {
+      "id":1,
+      "name":"Double Beef Burger",
+      "price":"₹120",
+      "image":"images/burger.png"
+    },
+    {
+      "id":2,
+      "name":"veggie Pizza",
+      "price":"₹149",
+      "image":"images/pizza.png"
+    },
+    {
+      "id":3,
+      "name":"Fried Chicken",
+      "price":"₹99",
+      "image":"images/fried-chicken.png"
+    },
+    {
+      "id":4,
+      "name":"Chicken Roll",
+      "price":"₹99",
+      "image":"images/chicken-roll.png"
+    },
+    {
+      "id":5,
+      "name":"Sub Sandwich",
+      "price":"₹99",
+      "image":"images/sandwich.png"
+    },
+    {
+      "id":6,
+      "name":"Chicken Lasanga",
+      "price":"₹199",
+      "image":"images/lasagna.png"
+    },
+    {
+      "id":7,
+      "name":"Itallian Spaghetti",
+      "price":"₹149",
+      "image":"images/spaghetti.png"
+    },
+    {
+      "id":8,
+      "name":"Spring Roll",
+      "price":"₹69",
+      "image":"images/spring-roll.png"
+    }
+    
+
+]
